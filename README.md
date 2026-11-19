@@ -40,7 +40,17 @@ While developing ShopSphere, I am focusing on:
 
 ## 📸 Screenshots
 
-*Screenshots will be added soon.*
+| Home Screen | Product Listing |
+|:---:|:---:|
+| ![Home Screen](https://github.com/user-attachments/assets/3fcb73d9-1bbf-4b7f-968b-effa288d1fd2) | ![Product Listing](https://github.com/user-attachments/assets/459270b8-217e-412e-bda0-32287ba7fa68) |
+
+| Product Details | Search Screen |
+|:---:|:---:|
+| ![Product Details](https://github.com/user-attachments/assets/c261d1a1-f25a-414d-97bd-b2feff565641) | ![Search Screen](https://github.com/user-attachments/assets/f1e9ff43-11ed-4151-be26-f1a94b318225) |
+
+###video
+
+![video](https://github.com/user-attachments/assets/102da077-de6a-44de-a5ca-f99139151a7f)
 
 ## 🚀 Project Status
 
