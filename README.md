@@ -52,15 +52,12 @@ While developing ShopSphere, I am focusing on:
 
 ![video](https://github.com/user-attachments/assets/102da077-de6a-44de-a5ca-f99139151a7f)
 
-## 🚀 Project Status
-
-Currently under development. More features and improvements will be added as development progresses.
 
 ## 👨‍💻 Developer
 
 **Dabeer Ahmad**
 
-- GitHub: [Your GitHub Profile](https://github.com/)
+
 
 ---
 
